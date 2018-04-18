@@ -6,7 +6,7 @@ Sadržaj
 
 ![ERA model](https://i.imgur.com/Nsn5Tro.jpg)
 
-<table class="tg">
+<table>
   <tr>
     <th class="tg-yw4l"><b>Animals</b></th>
     <th class="tg-yw4l"><b>Sports</b></th>
